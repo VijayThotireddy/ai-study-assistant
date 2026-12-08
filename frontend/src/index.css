@@ -1,0 +1,104 @@
+@import "tailwindcss";
+
+:root {
+  font-family: Inter, system-ui, sans-serif;
+  color: #e2e8f0;
+  background: #0b1120;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #334155 transparent;
+}
+
+.markdown p {
+  margin-bottom: 12px;
+}
+
+.markdown ul {
+  list-style-type: disc;
+  padding-left: 24px;
+  margin-bottom: 12px;
+}
+
+.markdown ol {
+  list-style-type: decimal;
+  padding-left: 24px;
+  margin-bottom: 12px;
+}
+
+.markdown h1,
+.markdown h2,
+.markdown h3 {
+  font-weight: 700;
+  margin: 16px 0 8px;
+}
+
+.markdown pre {
+  background: #020617;
+  padding: 12px;
+  border-radius: 8px;
+  overflow-x: auto;
+}
+
+
+.markdown {
+  overflow-wrap: break-word;
+  word-break: normal;
+  line-height: 1.8;
+  white-space: normal;
+}
+
+.markdown p {
+  margin-bottom: 12px;
+}
+
+.markdown li {
+  margin-bottom: 6px;
+}
+
+.markdown strong {
+  font-weight: 600;
+  color: #f1f5f9;
+}
+
+.markdown h1,
+.markdown h2,
+.markdown h3 {
+  color: #f1f5f9;
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+.markdown code {
+  overflow-wrap: anywhere;
+}
+
+.markdown pre {
+  overflow-x: auto;
+  white-space: pre;
+}
+
+.source-text {
+  white-space: pre-wrap;
+  word-break: normal;
+  overflow-wrap: break-word;
+  line-height: 1.7;
+}

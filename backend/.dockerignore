@@ -1,0 +1,11 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+chroma_data/
+db.sqlite3
+.git/
+media/
+staticfiles/
